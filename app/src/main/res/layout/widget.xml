@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@drawable/bg_widget" android:padding="16dp">
+
+    <LinearLayout android:id="@+id/head" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <FrameLayout android:layout_width="56dp" android:layout_height="56dp">
+            <ProgressBar android:id="@+id/ring" style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent" android:layout_height="match_parent"
+                android:indeterminate="false" android:max="100" android:progress="0"
+                android:progressDrawable="@drawable/ring"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                android:orientation="vertical" android:gravity="center">
+                <TextView android:id="@+id/count" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0" android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/goal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="/ 15" android:textColor="#9DB4CC" android:textSize="10sp"/>
+            </LinearLayout>
+        </FrameLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:orientation="vertical" android:layout_marginStart="12dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="今日印尼文" android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/streak" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="連續 0 天" android:textColor="#F2C14E" android:textSize="12sp"/>
+        </LinearLayout>
+        <TextView android:id="@+id/cat" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:background="@drawable/bg_chip" android:paddingStart="12dp" android:paddingEnd="12dp"
+            android:paddingTop="4dp" android:paddingBottom="4dp"
+            android:text="日常" android:textColor="#3A2A1F" android:textSize="12sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <TextView android:id="@+id/zh" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:text="" android:textColor="#FFFFFF" android:textSize="20sp"
+        android:textStyle="bold" android:maxLines="2" android:ellipsize="end"/>
+
+    <LinearLayout android:id="@+id/answer" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:layout_marginTop="6dp" android:visibility="gone">
+        <TextView android:id="@+id/id_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#F2C14E" android:textSize="17sp" android:textStyle="bold" android:maxLines="2" android:ellipsize="end"/>
+        <TextView android:id="@+id/hint" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#9DC4EE" android:textSize="12sp" android:maxLines="1" android:ellipsize="end"/>
+    </LinearLayout>
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+
+    <LinearLayout android:id="@+id/row_ask" android:layout_width="match_parent" android:layout_height="44dp"
+        android:orientation="horizontal" android:layout_marginTop="10dp">
+        <TextView android:id="@+id/btn_next" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+            android:background="@drawable/bg_btn" android:gravity="center" android:text="換一句"
+            android:textColor="#CFE0F3" android:textSize="15sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/btn_show" android:layout_width="0dp" android:layout_weight="2" android:layout_height="match_parent"
+            android:layout_marginStart="8dp" android:background="@drawable/bg_btn_main" android:gravity="center"
+            android:text="看答案" android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold"/>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/row_grade" android:layout_width="match_parent" android:layout_height="44dp"
+        android:orientation="horizontal" android:layout_marginTop="10dp" android:visibility="gone">
+        <TextView android:id="@+id/btn_no" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+            android:background="@drawable/bg_btn_no" android:gravity="center" android:text="不會"
+            android:textColor="#FFD0D0" android:textSize="15sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/btn_yes" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+            android:layout_marginStart="8dp" android:background="@drawable/bg_btn_yes" android:gravity="center"
+            android:text="記住了" android:textColor="#2A1D10" android:textSize="15sp" android:textStyle="bold"/>
+    </LinearLayout>
+</LinearLayout>
