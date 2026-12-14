@@ -6,27 +6,43 @@ import org.json.JSONArray;
 import org.json.JSONObject;
 import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
+import java.net.HttpURLConnection;
+import java.net.URL;
+import java.text.SimpleDateFormat;
 import java.time.LocalDate;
 import java.util.ArrayList;
+import java.util.Date;
+import java.util.Iterator;
 import java.util.List;
+import java.util.Locale;
 import java.util.Random;
 
-/** 句子資料與複習進度，App 與桌面小工具共用。 */
+/** 句子資料與複習進度，App 與桌面小工具共用。進度以印尼文句子為 key。 */
 public final class Trainer {
+    static final String URL_SENTENCES =
+            "https://raw.githubusercontent.com/JohnyChen076/bahasa-widget/main/sentences/sentences.json";
     private static final int[] IV = {0, 1, 2, 4, 7, 15, 30};
     private static String raw;
     private static JSONArray list;
 
     static SharedPreferences prefs(Context c) { return c.getSharedPreferences("bahasa", Context.MODE_PRIVATE); }
 
+    private static String read(InputStream in) throws Exception {
+        ByteArrayOutputStream b = new ByteArrayOutputStream();
+        byte[] buf = new byte[8192]; int n;
+        while ((n = in.read(buf)) > 0) b.write(buf, 0, n);
+        return b.toString("UTF-8");
+    }
+
+    static String builtinRaw(Context c) {
+        try (InputStream in = c.getAssets().open("sentences.json")) { return read(in); }
+        catch (Exception e) { return "[]"; }
+    }
+
     static synchronized String raw(Context c) {
         if (raw == null) {
-            try (InputStream in = c.getAssets().open("sentences.json")) {
-                ByteArrayOutputStream b = new ByteArrayOutputStream();
-                byte[] buf = new byte[8192]; int n;
-                while ((n = in.read(buf)) > 0) b.write(buf, 0, n);
-                raw = b.toString("UTF-8");
-            } catch (Exception e) { raw = "[]"; }
+            String r = prefs(c).getString("remote", null);
+            raw = r != null ? r : builtinRaw(c);
         }
         return raw;
     }
@@ -38,6 +54,48 @@ public final class Trainer {
         return list;
     }
 
+    static synchronized void resetCache() { raw = null; list = null; }
+
+    static String key(Context c, int i) {
+        JSONArray r = sentences(c).optJSONArray(i);
+        return r == null ? String.valueOf(i) : r.optString(2, String.valueOf(i));
+    }
+
+    /** 下載線上句庫；成功回傳句數，失敗丟出例外。 */
+    static int update(Context c) throws Exception {
+        HttpURLConnection con = (HttpURLConnection) new URL(URL_SENTENCES + "?t=" + System.currentTimeMillis()).openConnection();
+        con.setConnectTimeout(15000);
+        con.setReadTimeout(20000);
+        con.setUseCaches(false);
+        int code = con.getResponseCode();
+        if (code != 200) throw new Exception("伺服器回應 " + code);
+        String body;
+        try (InputStream in = con.getInputStream()) { body = read(in); } finally { con.disconnect(); }
+        JSONArray arr = new JSONArray(body);
+        if (arr.length() < 10) throw new Exception("句庫內容不完整");
+        for (int i = 0; i < arr.length(); i++) {
+            JSONArray r = arr.getJSONArray(i);
+            if (r.length() < 3 || r.getString(1).isEmpty() || r.getString(2).isEmpty())
+                throw new Exception("第 " + (i + 1) + " 句格式錯誤");
+        }
+        String at = new SimpleDateFormat("M/d HH:mm", Locale.TAIWAN).format(new Date());
+        prefs(c).edit().putString("remote", body).putString("remote_at", at)
+                .putLong("checked", System.currentTimeMillis()).apply();
+        resetCache();
+        return arr.length();
+    }
+
+    static String info(Context c) {
+        try {
+            SharedPreferences p = prefs(c);
+            JSONObject o = new JSONObject();
+            o.put("source", p.getString("remote", null) != null ? "線上" : "內建");
+            o.put("at", p.getString("remote_at", ""));
+            o.put("count", sentences(c).length());
+            return o.toString();
+        } catch (Exception e) { return "{}"; }
+    }
+
     static String today() { return LocalDate.now().toString(); }
 
     static JSONObject load(Context c) {
@@ -47,6 +105,23 @@ public final class Trainer {
             if (o.optJSONObject("c") == null) o.put("c", new JSONObject());
             if (o.optJSONObject("log") == null) o.put("log", new JSONObject());
             if (!o.has("goal")) o.put("goal", 15);
+            // 舊版以序號記錄進度，轉成以印尼文句子記錄
+            JSONObject cards = o.getJSONObject("c");
+            JSONArray builtin = new JSONArray(builtinRaw(c));
+            List<String> old = new ArrayList<>();
+            for (Iterator<String> it = cards.keys(); it.hasNext(); ) {
+                String k = it.next();
+                if (k.matches("\\d+")) old.add(k);
+            }
+            if (!old.isEmpty()) {
+                for (String k : old) {
+                    JSONArray r = builtin.optJSONArray(Integer.parseInt(k));
+                    JSONObject v = cards.getJSONObject(k);
+                    cards.remove(k);
+                    if (r != null) cards.put(r.optString(2), v);
+                }
+                save(c, o.toString());
+            }
         } catch (Exception ignored) { }
         return o;
     }
@@ -61,7 +136,7 @@ public final class Trainer {
         for (int i = 0; i < n; i++) {
             if (i == exclude) continue;
             rest.add(i);
-            JSONObject k = cards.optJSONObject(String.valueOf(i));
+            JSONObject k = cards.optJSONObject(key(c, i));
             if (k == null) fresh.add(i);
             else if (k.optString("due", "").compareTo(t) <= 0) due.add(i);
         }
@@ -75,7 +150,7 @@ public final class Trainer {
         try {
             JSONObject st = load(c);
             JSONObject cards = st.getJSONObject("c");
-            String key = String.valueOf(idx);
+            String key = key(c, idx);
             JSONObject k = cards.optJSONObject(key);
             if (k == null) k = new JSONObject();
             int lv = k.optInt("lv", 0);

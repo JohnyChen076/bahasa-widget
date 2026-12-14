@@ -112,6 +112,9 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .day b{font-size:12px;color:#fff}
 .set{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:16px;font-size:14px;color:var(--muted);flex-wrap:wrap}
 .set select{font:inherit;font-size:16px;background:var(--navy2);color:#fff;border:0;border-radius:12px;padding:8px 10px;min-height:44px}
+.upd{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:10px;padding-top:12px;border-top:1px dashed rgba(255,255,255,.2);font-size:14px;color:var(--muted)}
+.upd button{background:#2f6db3;color:#fff;font-weight:800;border-radius:12px;padding:0 16px;min-height:44px;flex:none}
+.upd button:disabled{opacity:.5}
 .set button{background:none;color:var(--muted);text-decoration:underline;min-height:44px}
 </style>
 <section class="card bot">
@@ -121,13 +124,18 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
     <label>每日目標 <select id="goal"><option>10</option><option selected>15</option><option>20</option><option>30</option></select></label>
     <button id="reset">重設進度</button>
   </div>
+  <div class="upd">
+    <span id="src">句庫載入中…</span>
+    <button id="upd">更新句子</button>
+  </div>
 </section>
 </div>
 
 <script>
 {
 const $=id=>document.getElementById(id);
-const S=JSON.parse(Android.sentences());
+let S=JSON.parse(Android.sentences());
+const key=i=>S[i][2];
 const K='indoSent.v1';let st={c:{},log:{},goal:15};
 const load=()=>{try{const s=JSON.parse(Android.load()||'null');if(s)st=Object.assign({c:{},log:{},goal:15},s)}catch(e){}};load();
 window.reloadState=()=>{load();$('goal').value=String(st.goal);pick()};
@@ -135,22 +143,22 @@ const save=()=>{try{Android.save(JSON.stringify(st))}catch(e){}};
 const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const today=()=>ymd(new Date());
 
-const cats=['全部',...new Set(S.map(s=>s[0]))];
+
 let cat='全部',mode='zh',cur=-1,shown=false;
-$('cats').innerHTML=cats.map(c=>`<button data-c="${c}" class="${c==cat?'on':''}">${c}</button>`).join('');
+const drawCats=()=>{const cats=['全部',...new Set(S.map(s=>s[0]))];if(!cats.includes(cat))cat='全部';$('cats').innerHTML=cats.map(c=>`<button data-c="${c}" class="${c==cat?'on':''}">${c}</button>`).join('')};drawCats();
 $('goal').value=String(st.goal);
 
 function pick(){
   const t=today(),pool=S.map((s,i)=>i).filter(i=>cat=='全部'||S[i][0]==cat);
-  const due=pool.filter(i=>st.c[i]&&st.c[i].due<=t&&i!==cur);
-  const fresh=pool.filter(i=>!st.c[i]&&i!==cur);
+  const due=pool.filter(i=>st.c[key(i)]&&st.c[key(i)].due<=t&&i!==cur);
+  const fresh=pool.filter(i=>!st.c[key(i)]&&i!==cur);
   const rest=pool.filter(i=>i!==cur);
   const from=due.length?due:fresh.length?fresh:rest;
   cur=from.length?from[Math.floor(Math.random()*from.length)]:pool[0];
   shown=false;render();
 }
 function render(){
-  const s=S[cur],c=st.c[cur];
+  const s=S[cur],c=st.c[key(cur)];
   $('cat').textContent=s[0];
   $('lvl').textContent=!c?'新句子':c.lv>=4?'已熟記':'複習 Lv.'+c.lv;
   $('prompt').textContent=mode=='zh'?s[1]:s[2];
@@ -166,10 +174,10 @@ function say(){
 function reveal(){if(shown)return;shown=true;render();if(mode=='zh')say()}
 function grade(g){
   if(!shown)return;
-  const c=st.c[cur]||{lv:0},d=new Date();
+  const c=st.c[key(cur)]||{lv:0},d=new Date();
   c.lv=g==0?0:g==1?Math.max(1,c.lv):c.lv+1;
   d.setDate(d.getDate()+[0,1,2,4,7,15,30][Math.min(c.lv,6)]);
-  c.due=ymd(d);st.c[cur]=c;
+  c.due=ymd(d);st.c[key(cur)]=c;
   const t=today();st.log[t]=(st.log[t]||0)+1;save();pick();
 }
 function streak(){let n=0;const d=new Date();if(!st.log[ymd(d)])d.setDate(d.getDate()-1);
@@ -204,6 +212,12 @@ document.addEventListener('keydown',e=>{if(e.target.tagName=='SELECT')return;
   if(e.code=='Space'){e.preventDefault();shown?grade(2):reveal()}
   else if(e.key=='1')grade(0);else if(e.key=='2')grade(1);else if(e.key=='3')grade(2);
   else if(e.key.toLowerCase()=='s')say()});
+const info=()=>{try{const o=JSON.parse(Android.info());$('src').textContent=`${o.source}句庫・${S.length} 句`+(o.at?`・${o.at} 更新`:'')}catch(e){}};
+window.onSentencesUpdated=(ok,msg)=>{const b=$('upd');b.disabled=false;b.textContent='更新句子';
+  if(ok){const n=S.length;S=JSON.parse(Android.sentences());drawCats();cur=-1;pick();info();$('src').textContent+=`（${S.length>n?'新增 '+(S.length-n)+' 句':'已是最新'}）`}
+  else $('src').textContent='更新失敗：'+msg};
+$('upd').onclick=()=>{const b=$('upd');b.disabled=true;b.textContent='下載中…';try{Android.update()}catch(e){window.onSentencesUpdated(false,'App 不支援')}};
+info();
 pick();
 }
 </script>

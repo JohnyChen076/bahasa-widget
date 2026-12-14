@@ -8,6 +8,7 @@ import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.Toast;
+import org.json.JSONObject;
 import java.util.Locale;
 
 public class MainActivity extends Activity implements TextToSpeech.OnInitListener {
@@ -29,6 +30,28 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
         web.loadUrl("file:///android_asset/index.html");
         setContentView(web);
         tts = new TextToSpeech(this, this);
+        // 每天自動檢查一次線上句庫（背景、不打擾）
+        long last = Trainer.prefs(this).getLong("checked", 0);
+        if (System.currentTimeMillis() - last > 24L * 3600 * 1000) runUpdate(true);
+    }
+
+    private void runUpdate(boolean silent) {
+        new Thread(() -> {
+            String js;
+            try {
+                Trainer.update(this);
+                Trainer.prefs(this).edit().putInt("w_idx", -1).apply();
+                WidgetProvider.refreshAll(this);
+                js = "window.onSentencesUpdated&&onSentencesUpdated(true,'')";
+            } catch (Exception e) {
+                Trainer.prefs(this).edit().putLong("checked", System.currentTimeMillis()).apply();
+                if (silent) return;
+                String m = e.getMessage() == null ? "請確認網路連線" : e.getMessage();
+                js = "window.onSentencesUpdated&&onSentencesUpdated(false," + JSONObject.quote(m) + ")";
+            }
+            final String f = js;
+            runOnUiThread(() -> web.evaluateJavascript(f, null));
+        }).start();
     }
 
     @Override
@@ -60,6 +83,8 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
 
     private class Bridge {
         @JavascriptInterface public String sentences() { return Trainer.raw(MainActivity.this); }
+        @JavascriptInterface public String info() { return Trainer.info(MainActivity.this); }
+        @JavascriptInterface public void update() { runUpdate(false); }
         @JavascriptInterface public String load() { return Trainer.load(MainActivity.this).toString(); }
         @JavascriptInterface public void save(String json) {
             Trainer.save(MainActivity.this, json);
