@@ -1,1 +1,1340 @@
-[["工廠", "今天要加班嗎？", "Hari ini lembur tidak?", "lembur = 加班"], ["工廠", "請先戴上安全帽。", "Tolong pakai helm dulu.", "pakai = 穿戴・dulu = 先"], ["工廠", "這台機器壞了。", "Mesin ini rusak.", "mesin = 機器・rusak = 壞"], ["工廠", "今天的產量是多少？", "Berapa hasil produksi hari ini?", "hasil = 結果、產量"], ["工廠", "明天早上八點開會。", "Besok jam delapan pagi ada rapat.", "rapat = 會議"], ["工廠", "請把報表傳給我。", "Tolong kirim laporannya ke saya.", "kirim = 寄送・laporan = 報表"], ["工廠", "有問題馬上告訴我。", "Kalau ada masalah, langsung kasih tahu saya.", "langsung = 馬上・kasih tahu = 告訴"], ["工廠", "這批貨什麼時候出？", "Barang ini kapan dikirim?", "barang = 貨・kapan = 何時"], ["工廠", "辛苦了，謝謝大家。", "Terima kasih atas kerja kerasnya, semuanya.", "kerja keras = 辛勤工作"], ["工廠", "請注意安全。", "Tolong hati-hati, utamakan keselamatan.", "hati-hati = 小心"], ["工廠", "他今天請假。", "Dia hari ini izin tidak masuk.", "izin = 請假、許可"], ["吃飯", "我要一杯冰咖啡。", "Saya mau satu es kopi.", "mau = 要"], ["吃飯", "不要辣，謝謝。", "Jangan pedas, ya. Terima kasih.", "jangan = 不要・pedas = 辣"], ["吃飯", "少糖就好。", "Gulanya sedikit saja.", "gula = 糖・sedikit = 少"], ["吃飯", "買單，多少錢？", "Minta bon, berapa totalnya?", "bon = 帳單"], ["吃飯", "可以外帶嗎？", "Bisa dibungkus?", "bungkus = 打包"], ["吃飯", "這個很好吃。", "Ini enak sekali.", "enak = 好吃"], ["吃飯", "你吃飯了嗎？", "Kamu sudah makan belum?", "sudah…belum = 已經…了沒"], ["吃飯", "我想喝水。", "Saya mau minum air putih.", "air putih = 白開水"], ["吃飯", "有什麼推薦的？", "Ada rekomendasi menu?", "rekomendasi = 推薦"], ["購物", "這個多少錢？", "Ini berapa harganya?", "harga = 價格"], ["購物", "可以便宜一點嗎？", "Bisa kurang sedikit?", "kurang = 少一點（殺價）"], ["購物", "太貴了。", "Terlalu mahal.", "mahal = 貴・murah = 便宜"], ["購物", "有大一點的嗎？", "Ada yang lebih besar?", "lebih = 更"], ["購物", "可以刷卡嗎？", "Bisa bayar pakai kartu?", "bayar = 付款"], ["購物", "可以用 QRIS 付嗎？", "Bisa bayar pakai QRIS?", "QRIS = 印尼掃碼支付"], ["購物", "我只是看看。", "Saya cuma lihat-lihat.", "cuma = 只是"], ["購物", "請給我收據。", "Tolong kasih struknya.", "struk = 收據"], ["交通", "請到這個地址。", "Tolong antar ke alamat ini.", "antar = 送・alamat = 地址"], ["交通", "在前面左轉。", "Di depan belok kiri.", "belok = 轉・kiri 左・kanan 右"], ["交通", "在這裡停就好。", "Berhenti di sini saja.", "berhenti = 停"], ["交通", "還要多久？", "Masih berapa lama lagi?", "lama = 久"], ["交通", "塞車很嚴重。", "Macetnya parah sekali.", "macet = 塞車・parah = 嚴重"], ["交通", "請開慢一點。", "Tolong pelan-pelan nyetirnya.", "pelan = 慢・nyetir = 開車"], ["交通", "加油站在哪裡？", "Pom bensin di mana?", "pom bensin = 加油站"], ["交通", "我明天去三寶瓏。", "Besok saya pergi ke Semarang.", "pergi = 去"], ["日常", "今天天氣很熱。", "Hari ini panas sekali.", "panas = 熱"], ["日常", "等一下。", "Tunggu sebentar.", "tunggu = 等・sebentar = 一下"], ["日常", "我聽不懂，請說慢一點。", "Saya kurang paham, tolong bicara pelan-pelan.", "paham = 懂"], ["日常", "這個印尼文怎麼說？", "Ini bahasa Indonesianya apa?", "bahasa = 語言"], ["日常", "沒關係。", "Tidak apa-apa.", "常用回應"], ["日常", "我忘記了。", "Saya lupa.", "lupa = 忘記"], ["日常", "好像要下雨了。", "Sepertinya mau hujan.", "sepertinya = 好像・hujan = 雨"], ["日常", "冷氣太冷了。", "AC-nya terlalu dingin.", "dingin = 冷"], ["日常", "明天見。", "Sampai jumpa besok.", "sampai jumpa = 再見"], ["日常", "我現在很忙。", "Saya lagi sibuk sekarang.", "lagi = 正在・sibuk = 忙"], ["住宿", "網路斷了。", "Internetnya mati.", "mati = 斷、熄"], ["住宿", "可以幫我打掃房間嗎？", "Bisa tolong bersihkan kamar saya?", "bersihkan = 清潔"], ["住宿", "熱水沒有了。", "Air panasnya tidak keluar.", "keluar = 出來"], ["住宿", "洗衣服要多少錢？", "Biaya laundry berapa?", "biaya = 費用"], ["住宿", "鑰匙放在櫃台。", "Kuncinya ditaruh di resepsionis.", "kunci = 鑰匙・taruh = 放"], ["社交", "很高興認識你。", "Senang berkenalan dengan Anda.", "berkenalan = 認識"], ["社交", "你住在哪裡？", "Kamu tinggal di mana?", "tinggal = 住"], ["社交", "週末有空嗎？", "Akhir pekan ada waktu?", "akhir pekan = 週末"], ["社交", "我請客。", "Saya yang traktir.", "traktir = 請客"], ["社交", "路上小心。", "Hati-hati di jalan.", "道別常用"], ["社交", "生日快樂！", "Selamat ulang tahun!", "ulang tahun = 生日"], ["社交", "我來自台灣。", "Saya dari Taiwan.", "dari = 來自"], ["社交", "你說得對。", "Betul juga kata kamu.", "betul = 對"], ["社交", "晚安，早點休息。", "Selamat malam, istirahat yang cukup ya.", "istirahat = 休息"]]
+[
+[
+"工廠",
+"今天要加班嗎？",
+"Hari ini lembur tidak?",
+"lembur = 加班"
+],
+[
+"工廠",
+"請先戴上安全帽。",
+"Tolong pakai helm dulu.",
+"pakai = 穿戴・dulu = 先"
+],
+[
+"工廠",
+"這台機器壞了。",
+"Mesin ini rusak.",
+"mesin = 機器・rusak = 壞"
+],
+[
+"工廠",
+"今天的產量是多少？",
+"Berapa hasil produksi hari ini?",
+"hasil = 結果、產量"
+],
+[
+"工廠",
+"明天早上八點開會。",
+"Besok jam delapan pagi ada rapat.",
+"rapat = 會議"
+],
+[
+"工廠",
+"請把報表傳給我。",
+"Tolong kirim laporannya ke saya.",
+"kirim = 寄送・laporan = 報表"
+],
+[
+"工廠",
+"有問題馬上告訴我。",
+"Kalau ada masalah, langsung kasih tahu saya.",
+"langsung = 馬上・kasih tahu = 告訴"
+],
+[
+"工廠",
+"這批貨什麼時候出？",
+"Barang ini kapan dikirim?",
+"barang = 貨・kapan = 何時"
+],
+[
+"工廠",
+"辛苦了，謝謝大家。",
+"Terima kasih atas kerja kerasnya, semuanya.",
+"kerja keras = 辛勤工作"
+],
+[
+"工廠",
+"請注意安全。",
+"Tolong hati-hati, utamakan keselamatan.",
+"hati-hati = 小心"
+],
+[
+"工廠",
+"他今天請假。",
+"Dia hari ini izin tidak masuk.",
+"izin = 請假、許可"
+],
+[
+"吃飯",
+"我要一杯冰咖啡。",
+"Saya mau satu es kopi.",
+"mau = 要"
+],
+[
+"吃飯",
+"不要辣，謝謝。",
+"Jangan pedas, ya. Terima kasih.",
+"jangan = 不要・pedas = 辣"
+],
+[
+"吃飯",
+"少糖就好。",
+"Gulanya sedikit saja.",
+"gula = 糖・sedikit = 少"
+],
+[
+"吃飯",
+"買單，多少錢？",
+"Minta bon, berapa totalnya?",
+"bon = 帳單"
+],
+[
+"吃飯",
+"可以外帶嗎？",
+"Bisa dibungkus?",
+"bungkus = 打包"
+],
+[
+"吃飯",
+"這個很好吃。",
+"Ini enak sekali.",
+"enak = 好吃"
+],
+[
+"吃飯",
+"你吃飯了嗎？",
+"Kamu sudah makan belum?",
+"sudah…belum = 已經…了沒"
+],
+[
+"吃飯",
+"我想喝水。",
+"Saya mau minum air putih.",
+"air putih = 白開水"
+],
+[
+"吃飯",
+"有什麼推薦的？",
+"Ada rekomendasi menu?",
+"rekomendasi = 推薦"
+],
+[
+"購物",
+"這個多少錢？",
+"Ini berapa harganya?",
+"harga = 價格"
+],
+[
+"購物",
+"可以便宜一點嗎？",
+"Bisa kurang sedikit?",
+"kurang = 少一點（殺價）"
+],
+[
+"購物",
+"太貴了。",
+"Terlalu mahal.",
+"mahal = 貴・murah = 便宜"
+],
+[
+"購物",
+"有大一點的嗎？",
+"Ada yang lebih besar?",
+"lebih = 更"
+],
+[
+"購物",
+"可以刷卡嗎？",
+"Bisa bayar pakai kartu?",
+"bayar = 付款"
+],
+[
+"購物",
+"可以用 QRIS 付嗎？",
+"Bisa bayar pakai QRIS?",
+"QRIS = 印尼掃碼支付"
+],
+[
+"購物",
+"我只是看看。",
+"Saya cuma lihat-lihat.",
+"cuma = 只是"
+],
+[
+"購物",
+"請給我收據。",
+"Tolong kasih struknya.",
+"struk = 收據"
+],
+[
+"交通",
+"請到這個地址。",
+"Tolong antar ke alamat ini.",
+"antar = 送・alamat = 地址"
+],
+[
+"交通",
+"在前面左轉。",
+"Di depan belok kiri.",
+"belok = 轉・kiri 左・kanan 右"
+],
+[
+"交通",
+"在這裡停就好。",
+"Berhenti di sini saja.",
+"berhenti = 停"
+],
+[
+"交通",
+"還要多久？",
+"Masih berapa lama lagi?",
+"lama = 久"
+],
+[
+"交通",
+"塞車很嚴重。",
+"Macetnya parah sekali.",
+"macet = 塞車・parah = 嚴重"
+],
+[
+"交通",
+"請開慢一點。",
+"Tolong pelan-pelan nyetirnya.",
+"pelan = 慢・nyetir = 開車"
+],
+[
+"交通",
+"加油站在哪裡？",
+"Pom bensin di mana?",
+"pom bensin = 加油站"
+],
+[
+"交通",
+"我明天去三寶瓏。",
+"Besok saya pergi ke Semarang.",
+"pergi = 去"
+],
+[
+"日常",
+"今天天氣很熱。",
+"Hari ini panas sekali.",
+"panas = 熱"
+],
+[
+"日常",
+"等一下。",
+"Tunggu sebentar.",
+"tunggu = 等・sebentar = 一下"
+],
+[
+"日常",
+"我聽不懂，請說慢一點。",
+"Saya kurang paham, tolong bicara pelan-pelan.",
+"paham = 懂"
+],
+[
+"日常",
+"這個印尼文怎麼說？",
+"Ini bahasa Indonesianya apa?",
+"bahasa = 語言"
+],
+[
+"日常",
+"沒關係。",
+"Tidak apa-apa.",
+"常用回應"
+],
+[
+"日常",
+"我忘記了。",
+"Saya lupa.",
+"lupa = 忘記"
+],
+[
+"日常",
+"好像要下雨了。",
+"Sepertinya mau hujan.",
+"sepertinya = 好像・hujan = 雨"
+],
+[
+"日常",
+"冷氣太冷了。",
+"AC-nya terlalu dingin.",
+"dingin = 冷"
+],
+[
+"日常",
+"明天見。",
+"Sampai jumpa besok.",
+"sampai jumpa = 再見"
+],
+[
+"日常",
+"我現在很忙。",
+"Saya lagi sibuk sekarang.",
+"lagi = 正在・sibuk = 忙"
+],
+[
+"住宿",
+"網路斷了。",
+"Internetnya mati.",
+"mati = 斷、熄"
+],
+[
+"住宿",
+"可以幫我打掃房間嗎？",
+"Bisa tolong bersihkan kamar saya?",
+"bersihkan = 清潔"
+],
+[
+"住宿",
+"熱水沒有了。",
+"Air panasnya tidak keluar.",
+"keluar = 出來"
+],
+[
+"住宿",
+"洗衣服要多少錢？",
+"Biaya laundry berapa?",
+"biaya = 費用"
+],
+[
+"住宿",
+"鑰匙放在櫃台。",
+"Kuncinya ditaruh di resepsionis.",
+"kunci = 鑰匙・taruh = 放"
+],
+[
+"社交",
+"很高興認識你。",
+"Senang berkenalan dengan Anda.",
+"berkenalan = 認識"
+],
+[
+"社交",
+"你住在哪裡？",
+"Kamu tinggal di mana?",
+"tinggal = 住"
+],
+[
+"社交",
+"週末有空嗎？",
+"Akhir pekan ada waktu?",
+"akhir pekan = 週末"
+],
+[
+"社交",
+"我請客。",
+"Saya yang traktir.",
+"traktir = 請客"
+],
+[
+"社交",
+"路上小心。",
+"Hati-hati di jalan.",
+"道別常用"
+],
+[
+"社交",
+"生日快樂！",
+"Selamat ulang tahun!",
+"ulang tahun = 生日"
+],
+[
+"社交",
+"我來自台灣。",
+"Saya dari Taiwan.",
+"dari = 來自"
+],
+[
+"社交",
+"你說得對。",
+"Betul juga kata kamu.",
+"betul = 對"
+],
+[
+"社交",
+"晚安，早點休息。",
+"Selamat malam, istirahat yang cukup ya.",
+"istirahat = 休息"
+],
+[
+"基礎",
+"我在工廠工作。",
+"Saya kerja di pabrik.",
+"saya = 我・kerja = 工作"
+],
+[
+"基礎",
+"你想喝什麼？",
+"Kamu mau minum apa?",
+"kamu = 你・mau = 想要・minum = 喝"
+],
+[
+"基礎",
+"她是我的同事。",
+"Dia rekan kerja saya.",
+"dia = 他/她・rekan kerja = 同事"
+],
+[
+"基礎",
+"我們（不含你）明天去雅加達。",
+"Kami besok pergi ke Jakarta.",
+"kami = 我們（不含聽者）"
+],
+[
+"基礎",
+"我們一起吃午餐吧。",
+"Ayo kita makan siang bersama.",
+"kita = 我們（含聽者）・ayo = 來吧"
+],
+[
+"基礎",
+"他們還在開會。",
+"Mereka masih rapat.",
+"mereka = 他們・masih = 還"
+],
+[
+"基礎",
+"這裡有廁所嗎？",
+"Di sini ada toilet?",
+"ada = 有"
+],
+[
+"基礎",
+"經理在辦公室嗎？",
+"Manajernya ada di kantor?",
+"ada = 在"
+],
+[
+"基礎",
+"你會說中文嗎？",
+"Kamu bisa bahasa Mandarin?",
+"bisa = 會、可以"
+],
+[
+"基礎",
+"你明天可以來嗎？",
+"Besok kamu bisa datang?",
+"bisa = 可以・datang = 來"
+],
+[
+"基礎",
+"你要去哪裡？",
+"Kamu mau pergi ke mana?",
+"pergi = 去・ke mana = 去哪"
+],
+[
+"基礎",
+"他幾點來？",
+"Dia datang jam berapa?",
+"datang = 來"
+],
+[
+"基礎",
+"我們去吃飯吧。",
+"Ayo kita pergi makan.",
+"makan = 吃"
+],
+[
+"基礎",
+"要多喝水喔。",
+"Banyak minum air, ya.",
+"minum = 喝・banyak = 多"
+],
+[
+"基礎",
+"讓我看一下。",
+"Coba saya lihat sebentar.",
+"lihat = 看・coba = 試試"
+],
+[
+"基礎",
+"我不知道。",
+"Saya tidak tahu.",
+"tahu = 知道"
+],
+[
+"基礎",
+"你知道他在哪裡嗎？",
+"Kamu tahu dia di mana?",
+"tahu = 知道・di mana = 在哪"
+],
+[
+"基礎",
+"你在哪裡工作？",
+"Kamu kerja di mana?",
+"kerja = 工作"
+],
+[
+"基礎",
+"我想買水。",
+"Saya mau beli air minum.",
+"beli = 買"
+],
+[
+"基礎",
+"他說明天放假。",
+"Dia bilang besok libur.",
+"bilang = 說・libur = 放假"
+],
+[
+"基礎",
+"你剛剛說什麼？",
+"Tadi kamu bilang apa?",
+"bilang = 說・tadi = 剛才"
+],
+[
+"基礎",
+"請在這裡等我。",
+"Tolong tunggu saya di sini.",
+"tunggu = 等・tolong = 請"
+],
+[
+"基礎",
+"可以幫我嗎？",
+"Bisa bantu saya?",
+"bantu = 幫忙"
+],
+[
+"基礎",
+"謝謝你的幫忙。",
+"Terima kasih atas bantuannya.",
+"bantuan = 幫助（名詞）"
+],
+[
+"基礎",
+"我先回家了。",
+"Saya pulang dulu, ya.",
+"pulang = 回家・dulu = 先"
+],
+[
+"基礎",
+"你幾點下班回家？",
+"Kamu pulang jam berapa?",
+"pulang = 回家"
+],
+[
+"基礎",
+"我不餓。",
+"Saya tidak lapar.",
+"tidak = 不・lapar = 餓"
+],
+[
+"基礎",
+"沒關係啦。",
+"Nggak apa-apa.",
+"nggak = 不（口語）"
+],
+[
+"基礎",
+"這不是我的。",
+"Ini bukan punya saya.",
+"bukan = 不是（否定名詞）・punya = 擁有"
+],
+[
+"基礎",
+"他不是印尼人，是台灣人。",
+"Dia bukan orang Indonesia, tapi orang Taiwan.",
+"bukan…tapi = 不是…而是"
+],
+[
+"基礎",
+"我已經吃過了。",
+"Saya sudah makan.",
+"sudah = 已經"
+],
+[
+"基礎",
+"貨還沒到。",
+"Barangnya belum datang.",
+"belum = 還沒"
+],
+[
+"基礎",
+"報表做好了沒？",
+"Laporannya sudah selesai belum?",
+"sudah…belum = …了沒・selesai = 完成"
+],
+[
+"基礎",
+"他正在開車。",
+"Dia sedang menyetir.",
+"sedang = 正在・menyetir = 開車"
+],
+[
+"基礎",
+"下個月我們將增加員工。",
+"Bulan depan kami akan menambah karyawan.",
+"akan = 將要・karyawan = 員工"
+],
+[
+"基礎",
+"這是什麼？",
+"Ini apa?",
+"apa = 什麼"
+],
+[
+"基礎",
+"他是誰？",
+"Dia siapa?",
+"siapa = 誰"
+],
+[
+"基礎",
+"誰負責這件事？",
+"Siapa yang bertanggung jawab?",
+"siapa = 誰・bertanggung jawab = 負責"
+],
+[
+"基礎",
+"你家在哪裡？",
+"Rumah kamu di mana?",
+"di mana = 在哪"
+],
+[
+"基礎",
+"我們什麼時候開始？",
+"Kapan kita mulai?",
+"kapan = 什麼時候・mulai = 開始"
+],
+[
+"基礎",
+"你有幾個小孩？",
+"Anak kamu berapa?",
+"berapa = 多少、幾個"
+],
+[
+"基礎",
+"你為什麼遲到？",
+"Kenapa kamu terlambat?",
+"kenapa = 為什麼"
+],
+[
+"基礎",
+"你覺得怎麼樣？",
+"Bagaimana menurut kamu?",
+"bagaimana = 怎麼樣・menurut = 依…看"
+],
+[
+"基礎",
+"這個怎麼用？",
+"Ini cara pakainya bagaimana?",
+"bagaimana = 怎麼・cara = 方法"
+],
+[
+"基礎",
+"我要咖啡和麵包。",
+"Saya mau kopi dan roti.",
+"dan = 和"
+],
+[
+"基礎",
+"你要茶還是咖啡？",
+"Kamu mau teh atau kopi?",
+"atau = 或、還是"
+],
+[
+"基礎",
+"很好吃，但是太辣。",
+"Enak, tapi terlalu pedas.",
+"tapi = 但是"
+],
+[
+"基礎",
+"我今天請假，因為生病。",
+"Saya izin hari ini karena sakit.",
+"karena = 因為・sakit = 生病"
+],
+[
+"基礎",
+"我在辦公室。",
+"Saya di kantor.",
+"di = 在"
+],
+[
+"基礎",
+"我要去銀行。",
+"Saya mau ke bank.",
+"ke = 到、往"
+],
+[
+"基礎",
+"他剛從工廠回來。",
+"Dia baru pulang dari pabrik.",
+"dari = 從・baru = 剛"
+],
+[
+"基礎",
+"我跟同事一起去。",
+"Saya pergi dengan teman kerja.",
+"dengan = 跟"
+],
+[
+"基礎",
+"可以用信用卡付嗎？",
+"Bisa bayar dengan kartu kredit?",
+"dengan = 用"
+],
+[
+"基礎",
+"我很好，謝謝。",
+"Saya baik-baik saja, terima kasih.",
+"baik = 好"
+],
+[
+"基礎",
+"這個房間很大。",
+"Kamar ini besar sekali.",
+"besar = 大"
+],
+[
+"基礎",
+"有小杯的嗎？",
+"Ada ukuran kecil?",
+"kecil = 小・ukuran = 尺寸"
+],
+[
+"基礎",
+"今天訂單很多。",
+"Hari ini pesanannya banyak.",
+"banyak = 多・pesanan = 訂單"
+],
+[
+"基礎",
+"我會說一點印尼文。",
+"Saya bisa sedikit bahasa Indonesia.",
+"sedikit = 一點"
+],
+[
+"基礎",
+"這件事非常重要。",
+"Hal ini sangat penting.",
+"sangat = 非常・penting = 重要"
+],
+[
+"基礎",
+"我也是。",
+"Saya juga.",
+"juga = 也"
+],
+[
+"基礎",
+"請幫我拿一下，謝謝。",
+"Tolong ambilkan, terima kasih.",
+"tolong = 請・ambilkan = 拿給（我）"
+],
+[
+"時間",
+"現在可以開始嗎？",
+"Sekarang bisa mulai?",
+"sekarang = 現在"
+],
+[
+"時間",
+"我等一下再打給你。",
+"Nanti saya telepon lagi.",
+"nanti = 等一下"
+],
+[
+"時間",
+"剛才有人找你。",
+"Tadi ada orang cari kamu.",
+"tadi = 剛才・cari = 找"
+],
+[
+"時間",
+"今天誰值班？",
+"Hari ini siapa yang piket?",
+"hari ini = 今天・piket = 值班"
+],
+[
+"時間",
+"明天會下雨嗎？",
+"Besok hujan tidak, ya?",
+"besok = 明天"
+],
+[
+"時間",
+"我昨天加班到很晚。",
+"Kemarin saya lembur sampai malam.",
+"kemarin = 昨天"
+],
+[
+"時間",
+"我後天休假。",
+"Lusa saya cuti.",
+"lusa = 後天・cuti = 休假"
+],
+[
+"時間",
+"會議在下週一。",
+"Rapatnya hari Senin minggu depan.",
+"minggu depan = 下週"
+],
+[
+"時間",
+"上個月的產量比較高。",
+"Produksi bulan lalu lebih tinggi.",
+"bulan lalu = 上個月・lebih = 更"
+],
+[
+"時間",
+"今年非常忙。",
+"Tahun ini sibuk sekali.",
+"tahun ini = 今年"
+],
+[
+"時間",
+"我每天早上七點到公司。",
+"Setiap pagi saya sampai kantor jam tujuh.",
+"pagi = 早上"
+],
+[
+"時間",
+"今天中午一起吃飯嗎？",
+"Siang ini makan bareng?",
+"siang = 中午・bareng = 一起（口語）"
+],
+[
+"時間",
+"下午三點有訪客。",
+"Jam tiga sore ada tamu.",
+"sore = 下午・tamu = 客人"
+],
+[
+"時間",
+"晚上八點我在家。",
+"Jam delapan malam saya di rumah.",
+"malam = 晚上"
+],
+[
+"時間",
+"他半夜才回家。",
+"Dia baru pulang tengah malam.",
+"tengah malam = 半夜・baru = 才"
+],
+[
+"時間",
+"等我幾秒鐘。",
+"Tunggu beberapa detik.",
+"detik = 秒・beberapa = 幾個"
+],
+[
+"時間",
+"再五分鐘就到。",
+"Lima menit lagi sampai.",
+"menit = 分鐘・sampai = 到達"
+],
+[
+"時間",
+"開車大約兩個小時。",
+"Naik mobil sekitar dua jam.",
+"jam = 小時・sekitar = 大約"
+],
+[
+"時間",
+"我在雅加達待三天。",
+"Saya di Jakarta tiga hari.",
+"hari = 天"
+],
+[
+"時間",
+"這個工作需要兩週。",
+"Pekerjaan ini butuh dua minggu.",
+"minggu = 週・butuh = 需要"
+],
+[
+"時間",
+"合約是六個月。",
+"Kontraknya enam bulan.",
+"bulan = 月"
+],
+[
+"時間",
+"我在印尼住兩年了。",
+"Saya sudah dua tahun tinggal di Indonesia.",
+"tahun = 年"
+],
+[
+"時間",
+"他總是很準時。",
+"Dia selalu tepat waktu.",
+"selalu = 總是・tepat waktu = 準時"
+],
+[
+"時間",
+"我常常去三寶瓏。",
+"Saya sering ke Semarang.",
+"sering = 常常"
+],
+[
+"時間",
+"有時候會停電。",
+"Kadang-kadang listrik mati.",
+"kadang-kadang = 有時候・listrik = 電"
+],
+[
+"時間",
+"我很少喝酒。",
+"Saya jarang minum alkohol.",
+"jarang = 很少"
+],
+[
+"時間",
+"他從不遲到。",
+"Dia tidak pernah terlambat.",
+"tidak pernah = 從不・terlambat = 遲到"
+],
+[
+"時間",
+"機器每天都要檢查。",
+"Mesin harus dicek setiap hari.",
+"setiap hari = 每天・dicek = 被檢查"
+],
+[
+"時間",
+"我馬上來。",
+"Saya segera datang.",
+"segera = 馬上"
+],
+[
+"時間",
+"請快一點。",
+"Tolong cepat sedikit.",
+"cepat = 快"
+],
+[
+"時間",
+"等很久了嗎？",
+"Sudah lama menunggu?",
+"lama = 久・menunggu = 等"
+],
+[
+"時間",
+"我出去一下。",
+"Saya keluar sebentar.",
+"sebentar = 一下子"
+],
+[
+"時間",
+"週一我在公司。",
+"Hari Senin saya di kantor.",
+"Senin = 週一"
+],
+[
+"時間",
+"週二有訓練。",
+"Hari Selasa ada pelatihan.",
+"Selasa = 週二・pelatihan = 訓練"
+],
+[
+"時間",
+"週三發薪水嗎？",
+"Gajiannya hari Rabu?",
+"Rabu = 週三・gajian = 發薪"
+],
+[
+"時間",
+"報表週四交。",
+"Laporannya dikumpulkan hari Kamis.",
+"Kamis = 週四・dikumpulkan = 被繳交"
+],
+[
+"時間",
+"週五下午我回三寶瓏。",
+"Jumat sore saya pulang ke Semarang.",
+"Jumat = 週五"
+],
+[
+"時間",
+"週六要上班嗎？",
+"Hari Sabtu masuk kerja?",
+"Sabtu = 週六・masuk kerja = 上班"
+],
+[
+"時間",
+"週日休息。",
+"Hari Minggu libur.",
+"Minggu = 週日（大寫）"
+],
+[
+"時間",
+"現在幾點？",
+"Sekarang jam berapa?",
+"也可說 Jam berapa sekarang?"
+],
+[
+"時間",
+"會議三點開始，開三個小時。",
+"Rapat mulai jam tiga, selama tiga jam.",
+"jam tiga = 三點・tiga jam = 三小時"
+],
+[
+"時間",
+"我們三點半見。",
+"Kita ketemu jam setengah empat.",
+"setengah empat = 3:30（4 點的一半）・ketemu = 見面"
+],
+[
+"時間",
+"公車三點十五分到。",
+"Busnya datang jam tiga lewat lima belas.",
+"lewat = 過"
+],
+[
+"時間",
+"現在是差十分四點。",
+"Sekarang jam empat kurang sepuluh.",
+"kurang = 差（3:50）"
+],
+[
+"時間",
+"下班前請關燈。",
+"Sebelum pulang, tolong matikan lampu.",
+"sebelum = 之前・matikan = 關掉"
+],
+[
+"時間",
+"吃完飯我們再談。",
+"Sesudah makan, baru kita bicara.",
+"sesudah = 之後・baru = 才"
+],
+[
+"時間",
+"會議之後我打給你。",
+"Setelah rapat, saya telepon kamu.",
+"setelah = 之後"
+],
+[
+"時間",
+"我工作到六點。",
+"Saya kerja sampai jam enam.",
+"sampai = 到（某時）"
+],
+[
+"時間",
+"請準時到。",
+"Tolong datang tepat waktu.",
+"tepat waktu = 準時"
+],
+[
+"時間",
+"對不起，我遲到了。",
+"Maaf, saya terlambat.",
+"terlambat = 遲到"
+],
+[
+"連接詞",
+"我和他是同事。",
+"Saya dan dia rekan kerja.",
+"dan = 和"
+],
+[
+"連接詞",
+"請帶身分證以及照片。",
+"Harap bawa KTP serta pas foto.",
+"serta = 以及（正式）・KTP = 身分證"
+],
+[
+"連接詞",
+"今天或明天都可以。",
+"Hari ini atau besok, dua-duanya boleh.",
+"atau = 或・boleh = 可以"
+],
+[
+"連接詞",
+"先洗手，然後吃飯。",
+"Cuci tangan dulu, lalu makan.",
+"lalu = 然後"
+],
+[
+"連接詞",
+"先填表，接著到二樓。",
+"Isi formulir dulu, kemudian ke lantai dua.",
+"kemudian = 接著・lantai = 樓層"
+],
+[
+"連接詞",
+"他也會來。",
+"Dia juga datang.",
+"juga = 也"
+],
+[
+"連接詞",
+"他很忙，甚至週末也上班。",
+"Dia sibuk sekali, bahkan akhir pekan juga kerja.",
+"bahkan = 甚至"
+],
+[
+"連接詞",
+"我想一起去，但是沒時間。",
+"Saya mau ikut, tetapi tidak ada waktu.",
+"tetapi = 但是・ikut = 跟著去"
+],
+[
+"連接詞",
+"產量增加了。然而，品質下降了。",
+"Produksi naik. Namun, kualitasnya turun.",
+"namun = 然而（句首）"
+],
+[
+"連接詞",
+"這不是機器的問題，而是人的問題。",
+"Ini bukan masalah mesin, melainkan masalah orang.",
+"melainkan = 而是（接在否定後）"
+],
+[
+"連接詞",
+"他說不知道，其實他知道。",
+"Dia bilang tidak tahu, padahal dia tahu.",
+"padahal = 明明、其實"
+],
+[
+"連接詞",
+"雖然下雨，我們還是去。",
+"Meskipun hujan, kami tetap pergi.",
+"meskipun = 雖然・tetap = 仍然"
+],
+[
+"連接詞",
+"即使很累，他還是來了。",
+"Walaupun capek, dia tetap datang.",
+"walaupun = 即使・capek = 累"
+],
+[
+"連接詞",
+"我喜歡咖啡，而她喜歡茶。",
+"Saya suka kopi, sedangkan dia suka teh.",
+"sedangkan = 而（對比）"
+],
+[
+"連接詞",
+"我因為塞車遲到了。",
+"Saya terlambat karena macet.",
+"karena = 因為"
+],
+[
+"連接詞",
+"會議延期，因為經理不在。",
+"Rapat ditunda sebab manajer tidak ada.",
+"sebab = 因為（正式）・ditunda = 延期"
+],
+[
+"連接詞",
+"我生病了，所以今天不去上班。",
+"Saya sakit, jadi hari ini tidak masuk.",
+"jadi = 所以"
+],
+[
+"連接詞",
+"若不遵守規定，就會收到警告。",
+"Jika tidak ikut aturan, maka akan diberi peringatan.",
+"maka = 那就、因此・peringatan = 警告"
+],
+[
+"連接詞",
+"他睡不夠，以致上班遲到。",
+"Dia kurang tidur sehingga terlambat masuk kerja.",
+"sehingga = 以致於"
+],
+[
+"連接詞",
+"原料漲價了，因此售價要調整。",
+"Harga bahan naik. Oleh karena itu, harga jual harus disesuaikan.",
+"oleh karena itu = 因此・disesuaikan = 被調整"
+],
+[
+"連接詞",
+"機器壞了，結果生產停了兩小時。",
+"Mesinnya rusak. Akibatnya, produksi berhenti dua jam.",
+"akibatnya = 結果"
+],
+[
+"連接詞",
+"如果你有空，我們去喝咖啡。",
+"Kalau kamu ada waktu, kita minum kopi.",
+"kalau = 如果（口語）"
+],
+[
+"連接詞",
+"如果有問題，請聯絡我。",
+"Jika ada pertanyaan, silakan hubungi saya.",
+"jika = 如果（正式）・hubungi = 聯絡"
+],
+[
+"連接詞",
+"若發生火災，請使用緊急出口。",
+"Apabila terjadi kebakaran, gunakan pintu darurat.",
+"apabila = 若是・pintu darurat = 緊急出口"
+],
+[
+"連接詞",
+"只要你認真，一定可以。",
+"Asal kamu rajin, pasti bisa.",
+"asal = 只要・rajin = 勤勞"
+],
+[
+"連接詞",
+"每天都上班，除了週日。",
+"Setiap hari masuk kerja, kecuali hari Minggu.",
+"kecuali = 除了、除非"
+],
+[
+"連接詞",
+"假如我印尼文很流利，事情會容易很多。",
+"Seandainya saya lancar bahasa Indonesia, pasti lebih mudah.",
+"seandainya = 假如・lancar = 流利"
+],
+[
+"連接詞",
+"我到的時候，他已經走了。",
+"Ketika saya sampai, dia sudah pergi.",
+"ketika = 當…的時候"
+],
+[
+"連接詞",
+"開會的時候請關手機。",
+"Saat rapat, tolong matikan HP.",
+"saat = 當…時・HP = 手機"
+],
+[
+"連接詞",
+"我小時候住在台灣。",
+"Waktu kecil saya tinggal di Taiwan.",
+"waktu = …的時候（口語）"
+],
+[
+"連接詞",
+"睡覺前別喝咖啡。",
+"Jangan minum kopi sebelum tidur.",
+"sebelum = 在…之前"
+],
+[
+"連接詞",
+"自從他來了，工廠變得更好。",
+"Sejak dia datang, pabriknya jadi lebih baik.",
+"sejak = 自從・jadi = 變得"
+],
+[
+"連接詞",
+"他一邊吃飯一邊玩手機。",
+"Dia makan sambil main HP.",
+"sambil = 一邊…一邊"
+],
+[
+"連接詞",
+"放假期間我回台灣。",
+"Selama libur, saya pulang ke Taiwan.",
+"selama = 在…期間"
+],
+[
+"連接詞",
+"營業到晚上十點。",
+"Buka hingga jam sepuluh malam.",
+"hingga = 直到"
+],
+[
+"連接詞",
+"早點睡，才不會累。",
+"Tidur lebih awal supaya tidak capek.",
+"supaya = 為了、以便"
+],
+[
+"連接詞",
+"戴上口罩比較安全。",
+"Pakai masker agar aman.",
+"agar = 以便・aman = 安全"
+],
+[
+"連接詞",
+"我學印尼文是為了工作。",
+"Saya belajar bahasa Indonesia untuk kerja.",
+"untuk = 為了"
+],
+[
+"連接詞",
+"他說明天他會來。",
+"Dia bilang bahwa besok dia akan datang.",
+"bahwa = 引導子句（…這件事）"
+],
+[
+"連接詞",
+"穿紅衣服的那個人是誰？",
+"Orang yang pakai baju merah itu siapa?",
+"yang = 的、那個（關係詞）"
+],
+[
+"連接詞",
+"就像我昨天說的。",
+"Seperti yang saya bilang kemarin.",
+"seperti = 像"
+],
+[
+"連接詞",
+"與其等，不如自己去。",
+"Daripada menunggu, lebih baik pergi sendiri.",
+"daripada = 與其・lebih baik = 不如"
+],
+[
+"連接詞",
+"不論員工還是主管都要參加。",
+"Baik karyawan maupun atasan harus ikut.",
+"baik…maupun = 不論…還是・atasan = 主管"
+],
+[
+"連接詞",
+"不是今天，而是明天。",
+"Bukan hari ini, tapi besok.",
+"bukan…tapi = 不是…而是"
+],
+[
+"連接詞",
+"他不只會說印尼文，還會說英文。",
+"Dia tidak hanya bisa bahasa Indonesia, tetapi juga bahasa Inggris.",
+"tidak hanya…tetapi juga = 不只…還"
+],
+[
+"連接詞",
+"貨不知道是今天還是明天到。",
+"Barangnya datang entah hari ini, entah besok.",
+"entah…entah = 不知是…還是"
+],
+[
+"連接詞",
+"越常練習越流利。",
+"Makin sering latihan, makin lancar.",
+"makin…makin = 越…越"
+],
+[
+"連接詞",
+"然後發生了什麼事？",
+"Terus, apa yang terjadi?",
+"terus = 然後（口語）・terjadi = 發生"
+],
+[
+"連接詞",
+"我先回去，因為明天要早起。",
+"Saya pulang dulu, soalnya besok harus bangun pagi.",
+"soalnya = 因為（口語）"
+],
+[
+"連接詞",
+"他昨天沒睡，所以才那麼累。",
+"Dia kemarin tidak tidur, makanya capek.",
+"makanya = 所以才"
+],
+[
+"連接詞",
+"那如果他不來呢？",
+"Trus kalau dia tidak datang?",
+"trus kalau = 那如果（口語）"
+],
+[
+"連接詞",
+"先開會，之後去吃飯。",
+"Rapat dulu, habis itu makan.",
+"habis itu = 之後（口語）"
+]
+]
